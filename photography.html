@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Photography | Pure Jam Crochet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 1. Landscape Gallery Box */
+        .photo-landscape-box {
+            display: grid;
+            grid-template-columns: 2fr 1fr; /* Big photo takes 2 parts, sidebar takes 1 */
+            grid-template-rows: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            border: 3px solid var(--accent);
+        }
+
+        .photo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 2px solid var(--nav-bg);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Titles on pictures */
+        .photo-title {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 105, 180, 0.7); /* Pink tint */
+            color: white;
+            padding: 5px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .big-photo { grid-row: span 2; height: 400px; }
+        .small-photo { height: 192px; }
+
+        /* 2. Story and Q&A Boxes */
+        .info-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .info-box {
+            background: var(--card-bg);
+            border: 3px solid var(--accent);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: left;
+        }
+
+        .info-box h2 {
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .qa-item { margin-bottom: 15px; }
+        .qa-item b { color: var(--btn-border); display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="controls">
+            <button id="theme-toggle">Dark Mode</button> 
+            <button id="music-toggle">Play Music</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="goals.html">My Goals</a>
+            <a href="future.html">Future Me</a>
+            <a href="environment.html">My Environment</a>
+            <a href="photography.html">Street Photography</a>
+            <a href="MBML.html">My Brand, My Logo</a>
+            <a href="SocMed.html">Socials</a>
+            <a href="thnx.html">Thank You</a>
+        </nav>
+    </div>
+
+    <main class="content-area">
+        <h1>GE009 Assignment</h1>
+
+        <div class="photo-landscape-box">
+            <div class="photo-item big-photo">
+                <img src="p1.jpg" alt="Main Street">
+                <div class="photo-title">Kwek-kwek</div>
+            </div>
+            <div class="photo-item small-photo">
+                <img src="p2.jpg" alt="Detail 1">
+                <div class="photo-title">Road</div>
+            </div>
+            <div class="photo-item small-photo">
+                <img src="p3.jpg" alt="Detail 2">
+                <div class="photo-title">Chikahan</div>
+            </div>
+        </div>
+
+        <div class="info-container">
+            <div class="info-box">
+                <h2>Story</h2>
+                <p>Under the heat of the afternoon sun, the best part of the day isn't found inside the classroom, but right here at the street corner. After a long day of lectures, there is nothing better than standing by the colorful food cart, sharing a quick snack and a cold drink with friends. The sound of the neighborhood and the smell of local treats make all the hard work feel worth it. It's a simple moment of rest and laughter that gives us the energy to keep walking toward our big dreams.</p>
+                <p>I started this journey back in college, wandering through downtown with nothing but an old camera and a curiosity for human stories.</p>
+            </div>
+
+            <div class="info-box">
+                <h2>Q&A Session</h2>
+                <div class="qa-item">
+                    <b>Q: What story does your photo tell?
+</b>
+                    <span>The photo tells a story of the daily grind and the "small wins" of student life. It captures a moment of connection between students from San Mateo Municipal College and a local street vendor. It shows how, despite the rising costs of living, a simple snack like kwek-kwek serves as a bridge-filling the students' stomachs for their next class while helping a hardworking vendor earn a living to support his family.
+</span>
+                </div>
+
+                <div class="qa-item">
+                    <b>Q: Why did you choose this subject?</b>
+                    <span>I chose this subject because it is a very relatable scene in Filipino culture, especially for students. It highlights the reality of inflation and the struggle of making a living today. It's not just about food; it's about the community and how we lean on one another-students supporting small businesses and vendors providing affordable meals for the youth.
+</span>
+                </div>
+
+ <div class="qa-item">
+                    <b>Q: What elements make your photo effective?</b>
+                    <span>Timing:The photo captures a real, candid moment-the exchange of money and the student holding the cup of food-making it feel authentic rather than staged.
+ Composition: The use of the corrugated fence as a backdrop and the overhanging tree creates a "framed" look that keeps the focus on the interaction at the cart.
+Lighting: The harsh afternoon sunlight creates strong shadows, which emphasizes the heat the characters are enduring and makes the shade of the umbrella look even more essential.
+Emotions: There is a sense of quiet focus and tired persistence. You can feel the students' exhaustion from school and the vendor's steady patience as he works.
+</span>
+                </div>
+
+<div class="qa-item">
+                    <b>Q: What challenges did you encounter while taking the photo?</b>
+                    <span>Lighting Contrast: The sun was very bright, making it hard to balance the dark shadows under the umbrella with the bright, washed-out background.
+Crowded Space: Because it's a public area, there were other people and objects (like the bicycle and the other umbrella) that made it difficult to get a perfectly "clean" shot of just the main subjects.
+Candid Movement: Since the subjects were moving (buying, dipping sauce, talking), it was a challenge to snap the shutter at the exact moment the interaction was clearest. As well as the fact that I do not have any consent on taking pictures, I looked like a creepy stalker (jk hahaha)
+</span>
+                </div>
+
+<div class="qa-item">
+                    <b>Q: How can you improve your shot next time?</b>
+                    <span>Angle: I could try a lower angle to make the vendor and the cart look more prominent, giving more "power" to the person working.
+Focus: I would try to get a bit closer to capture the facial expressions more clearly, especially to show the emotion of the conversation regarding the price of the food.
+Background: I would try to position myself so that the background is less distracting, perhaps blurring it more to make the blue uniforms of the students pop against the cart.</span>
+                </div>
+
+
+            </div>
+        </div>
+    </main>
+
+    <audio id="bg-music" loop><source src="KOLAR_S - Elbi Foodtrip (Official Audio) [dhv4bFCC2fA].mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

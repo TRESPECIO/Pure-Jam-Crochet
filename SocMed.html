@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Socials | Pure Jam Crochet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Social Media Layout */
+        .socials-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+            padding: 20px;
+        }
+
+        .social-card {
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .social-card:hover {
+            transform: scale(1.1); /* Pop effect on hover */
+        }
+
+        .social-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .social-icon {
+            width: 80px;  /* Size of the logo */
+            height: 80px;
+            object-fit: contain;
+            background: white;
+            padding: 10px;
+            border-radius: 20px;
+            border: 3px solid var(--accent);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+        }
+
+        .username {
+            font-weight: bold;
+            font-size: 14px;
+            display: block;
+            color: var(--text-color);
+            background: var(--nav-bg);
+            padding: 5px 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="controls">
+            <button id="theme-toggle">Dark Mode</button> 
+            <button id="music-toggle">Play Music</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="goals.html">My Goals</a>
+            <a href="future.html">Future Me</a>
+            <a href="environment.html">My Environment</a>
+            <a href="photography.html">Street Photography</a>
+            <a href="MBML.html">My Brand, My Logo</a>
+            <a href="SocMed.html">Socials</a>
+            <a href="thnx.html">Thank You</a>
+        </nav>
+    </div>
+
+    <main class="content-area">
+        <h1>Connect With Me!</h1>
+        <p>Click the icons below to visit my official pages</p>
+
+        <div class="socials-container">
+            <div class="social-card">
+                <a href="https://www.tiktok.com/@hotdog.with.marshmallow?is_from_webapp=1&sender_device=pc" target="_blank" class="social-link">
+                    <img src="tt.jpg" class="social-icon" alt="TikTok">
+                    <span class="hotdog.with.marshmallow">@hotdog.with.marshmallow</span>
+                </a>
+            </div>
+
+            <div class="social-card">
+                <a href="https://www.instagram.com/xoxo._maica?igsh=MWN4YjFtaW9lazh4Zw==" target="_blank" class="social-link">
+                    <img src="ig.jpg" class="social-icon" alt="Instagram">
+                    <span class="xoxo._maica">@xoxo._maica</span>
+                </a>
+            </div>
+
+            <div class="social-card">
+                <a href="https://www.facebook.com/share/18WAyLih1A/" target="_blank" class="social-link">
+                    <img src="fb.jpg" class="social-icon" alt="Facebook">
+                    <span class="Jeemaica Trespecio">@Jeemaica Trespecio</span>
+                </a>
+            </div>
+
+            <div class="social-card">
+                <a href="https://open.spotify.com/user/hxizsx98nopl15a5wql3cr932?si=vuJQbputRfaT5pAFyeGeJw" target="_blank" class="social-link">
+                    <img src="sp.jpg" class="social-icon" alt="Pinterest">
+                    <span class="dizispresa">@dizispresa</span>
+                </a>
+            </div>
+
+            <div class="social-card">
+                <a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSHxTsKqMbqMVlcSrfQZbHjJfnTswXTrXRsnZlKMjbmpvKjsdnVVKgqhbSlgpmwnMCdbpktC" class="social-link">
+                    <img src="em.jpg" class="social-icon" alt="Email">
+                    <span class="t.jeemaica@gmail.com">t.jeemaica@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <audio id="bg-music" loop><source src="KOLAR_S - Elbi Foodtrip (Official Audio) [dhv4bFCC2fA].mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

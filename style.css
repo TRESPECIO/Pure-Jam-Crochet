@@ -1,0 +1,208 @@
+:root {
+    --bg-color: #ffe4e1; 
+    --text-color: #4a4a4a;
+    --nav-bg: #ffb6c1;
+    --accent: #ff69b4;
+    --btn-border: #d02090; 
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --square: rgba(255, 105, 180, 0.6); 
+}
+
+[data-theme="dark"] {
+    --bg-color: #2d1b22;
+    --text-color: #ffc0cb;
+    --nav-bg: #502d3a;
+    --accent: #ff85a2;
+    --btn-border: #ff1493;
+    --card-bg: rgba(0, 0, 0, 0.7);
+    --square: rgba(255, 105, 180, 0.15);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    transition: 0.3s;
+    /* This pushes content down so it doesn't hide under the sticky header */
+    padding-top: 180px; 
+    background-image: 
+        linear-gradient(45deg, var(--square) 25%, transparent 25%), 
+        linear-gradient(-45deg, var(--square) 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, var(--square) 75%), 
+        linear-gradient(-45deg, transparent 75%, var(--square) 75%);
+    background-size: 60px 60px;
+}
+
+/* --- STICKY HEADER WITH CHECKERED BACKGROUND --- */
+.header-wrapper {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    
+    /* Matches the body background color */
+    background-color: var(--bg-color); 
+    
+    /* ADDING THE CHECKERED PATTERN HERE TOO */
+    background-image: 
+        linear-gradient(45deg, var(--square) 25%, transparent 25%), 
+        linear-gradient(-45deg, var(--square) 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, var(--square) 75%), 
+        linear-gradient(-45deg, transparent 75%, var(--square) 75%);
+    background-size: 60px 60px;
+    
+    padding: 15px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-bottom: 3px solid var(--accent); /* Makes the "sticky" part stand out */
+}
+
+.controls { text-align: center; margin-bottom: 10px; }
+
+button {
+    background: var(--accent);
+    color: white;
+    border: 3px solid var(--btn-border);
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+nav {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    background: var(--nav-bg); padding: 12px; border-radius: 50px;
+    border: 3px solid var(--accent); max-width: 90%; margin: 0 auto;
+}
+
+nav a {
+    text-decoration: none; color: var(--text-color); font-weight: bold;
+    padding: 8px 15px; border-radius: 20px; background: var(--card-bg);
+    border: 1px solid var(--accent); font-size: 14px;
+}
+
+/* MAIN CONTENT BOX */
+.content-area {
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 40px;
+    background: var(--card-bg);
+    border-radius: 30px;
+    text-align: center;
+    border: 4px solid var(--accent);
+    box-sizing: border-box;
+}
+
+/* IMAGE CONTAINER (FORCED MEDIUM SIZE) */
+.image-container {
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border: 3px solid var(--accent);
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.image-container img {
+    width: 100px !important;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+:root {
+    --bg-color: #ffeef2; /* Light Pink background */
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --accent: #ff69b4; /* Hot Pink */
+    --nav-bg: #ffb6c1;
+}
+
+[data-theme="dark"] {
+    --bg-color: #2d1b24; /* Dark Wine/Plum */
+    --text-color: #ffc0cb;
+    --card-bg: #3d2631;
+    --accent: #ff8da1;
+    --nav-bg: #1a0f14;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+
+}
+<style>
+    /* 1. Main Container */
+    .about-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* 2. Portrait Group (Top Row) */
+    .portrait-row {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+
+    .portrait-card {
+        background: var(--card-bg);
+        border: 3px solid var(--accent);
+        border-radius: 20px;
+        padding: 20px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .portrait-card img {
+        width: 100%;
+        height: 350px; /* Tall height for your cat and portraits */
+        object-fit: cover;
+        border-radius: 15px;
+        border: 2px solid var(--nav-bg);
+        margin-bottom: 15px;
+    }
+
+    /* 3. Landscape Group (Wide Rows) */
+    .landscape-card {
+        background: var(--card-bg);
+        border: 3px solid var(--accent);
+        border-radius: 20px;
+        padding: 25px;
+        display: grid;
+        grid-template-columns: 1fr 1.2fr; /* Image and text side-by-side */
+        gap: 30px;
+        align-items: center;
+    }
+
+    /* Make the title span across the top of the landscape card */
+    .landscape-card h3 {
+        grid-column: span 2;
+        text-align: center;
+        margin-bottom: 15px;
+        color: var(--accent);
+    }
+
+    .landscape-card img {
+        width: 100%;
+        height: 300px; /* Fixed height for landscape images */
+        object-fit: contain; /* Keeps the whole family visible! */
+        background: rgba(255, 255, 255, 0.3); /* Soft background fill */
+        border-radius: 15px;
+        border: 2px solid var(--nav-bg);
+    }
+
+    .landscape-text {
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    .content-area { max-width: 95% !important; }
+</style>

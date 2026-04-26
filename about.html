@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me | Pure Jam Crochet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Group 1: Portrait (Me, Favorites, Hobbies) */
+        .portrait-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .portrait-card {
+            background: var(--card-bg);
+            border: 3px solid var(--accent);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .portrait-card img {
+            width: 100%;
+            height: 350px; 
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid var(--nav-bg);
+            margin-bottom: 15px;
+        }
+
+        /* Group 2: Landscape (Family, Girlfriend, College) */
+        .landscape-card {
+            background: var(--card-bg);
+            border: 3px solid var(--accent);
+            border-radius: 20px;
+            padding: 25px;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .landscape-card h3 {
+            grid-column: span 2;
+            text-align: center;
+            margin-bottom: 15px;
+            color: var(--accent);
+        }
+
+        .landscape-card img {
+            width: 100%;
+            height: 300px; 
+            object-fit: contain; 
+            background: rgba(255, 255, 255, 0.2); 
+            border-radius: 15px;
+            border: 2px solid var(--nav-bg);
+        }
+
+        .landscape-text {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        .content-area { max-width: 95% !important; }
+
+        @media (max-width: 768px) {
+            .landscape-card { grid-template-columns: 1fr; }
+            .landscape-card h3, .landscape-card img { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="controls">
+            <button id="theme-toggle">Dark Mode</button> 
+            <button id="music-toggle">Play Music</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="goals.html">My Goals</a>
+            <a href="future.html">Future Me</a>
+            <a href="environment.html">My Environment</a>
+            <a href="photography.html">Street Photography</a>
+            <a href="MBML.html">My Brand, My Logo</a>
+            <a href="SocMed.html">Socials</a>
+            <a href="thnx.html">Thank You</a>
+        </nav>
+    </div>
+
+    <main class="content-area">
+        <h1>Get to Know the Person Behind the Crochet Hooks!</h1>
+
+        <div class="about-grid">
+            
+            <div class="portrait-row">
+                <div class="portrait-card">
+                    <img src="m1.jpg" alt="Me">
+                    <h3>Me</h3>
+                    <p>Hi, Hello, and Mabuhay! 
+<p>My full name is Jeemaica Dagasdas Trespecio, but most people call me Jam or Jjamppong. I am 20 years old, and I have the unique joy of being born on December 25, 2005</p>
+
+<p>I am a first-year college student currently pursuing a Bachelor of Elementary Education (BEEd 1-A) at San Mateo Municipal College. At my core, I am a grounding figure, a dedicated student, and a creator who finds beauty in everything-from the intricate stitches of a handmade gift to the lively chaos of a home filled with sisters and pets."</p>
+                   
+                </div>
+
+                <div class="portrait-card">
+                    <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bXNqZzJycGVjYWtvaTh0MzNmdHoxdmh5M2IwMXdxd2QzdjkwZjN4MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LHZyixOnHwDDy/giphy.gif" alt="Favorites">
+                    <h3>Favorites</h3>
+                    <p><b>animal:</b> cats!</p>
+                    <p><b>food:</b> cheese sticks na walang laman</p>
+                    <p><b>color:</b> pink</p>
+                    <p><b>filipino band/artist:</b> KOLARIS (pls stream their songs)</p>
+                    <p><b>flower:</b> tulips</p>
+                    <p><b>ice cream:</b> vanilla</p>
+                </div>
+
+                <div class="portrait-card">
+                    <img src="hobby.jpg" alt="Hobby">
+                    <h3>Hobbies</h3>
+                    <p>I am a creative soul who finds joy in bringing ideas to life, whether through the rhythm of my crochet hook or the flow of my writing. I enjoy turning simple yarn into handmade treasures like 3D figures and accessories for my cats, Machi and Ace. When I am not crafting with my hands, I get lost in meaningful stories or express my own perspective through writing literature. These hobbies allow me to stay productive while keeping my imagination active and sharp.</p>
+                </div>
+            </div>
+
+            <div class="landscape-card">
+                <h3>My Family</h3>
+                <img src="family.jpg" alt="Family">
+                <div class="landscape-text">
+                    <p>I come from a big, loving family that always keeps things lively. I have four sisters, including Ynah, Jeezmyn, and Judilyn, along with my eldest sister, Ate Jeezreal, who is currently working hard as a nursing student. While my sisters and I are close, my father lives and works away in Dubai to support us. Even with the distance, my family is a huge part of my life and the inspiration behind much of what I do. Between my sisters' different paths and our shared love for our pets, there is never a dull moment when we are all together.</p>
+                </div>
+            </div>
+
+            <div class="landscape-card">
+                <h3>My Girlfriend</h3>
+                <img src="aby.jpg" alt="Girlfriend">
+                <div class="landscape-text">
+                    <p>My girlfriend, Aby, is a very special part of my life and a constant source of support. Our story began during our Senior High School years, and having her by my side since then has made my journey even more special. She is not just my girlfriend, but a supportive partner who inspires me to keep reaching for my goals and creative dreams. Her personality is the perfect blend of kindness and strength, making every moment we spend together feel meaningful and lively. Whether we are sharing a quiet afternoon or navigating life's challenges, her love is a grounding force that I deeply treasure. She is a huge part of my journey, and I am incredibly grateful to have her by my side.</p>
+                </div>
+            </div>
+
+            <div class="landscape-card">
+                <h3>My College Life</h3>
+                <img src="c1.jpg" alt="College">
+                <div class="landscape-text">
+                    <p>I am lucky to be surrounded by a great circle of friends like Angel, Pauleen, Mami Jenalyn, Sherwin, and Da-a, who make every college day feel like an adventure. Beyond our shared laughs, I am a proud member of the Metamorphosis school publication, where I contribute to the Literary Department by sharing meaningful stories and perspectives. I also stay active on campus as part of the events committee for the Association of Future Educators (AFE), helping organize activities for my fellow students. These roles allow me to combine my love for writing and leadership while building the skills I need for my future career. Having such a solid support system and these rewarding achievements makes my student journey truly complete</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <audio id="bg-music" loop><source src="KOLAR_S - Elbi Foodtrip (Official Audio) [dhv4bFCC2fA].mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

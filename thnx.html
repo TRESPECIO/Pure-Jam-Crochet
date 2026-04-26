@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Thank You | Pure Jam Crochet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* GIF Styling */
+        .thnx-gif-container {
+            margin: 30px auto;
+            padding: 15px;
+            background: white;
+            border: 5px solid var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+            line-height: 0;
+        }
+
+        .thnx-gif-container img {
+            width: 350px !important; 
+            height: 350px !important; 
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .thnx-text {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            margin-top: 20px;
+        }
+
+        /* --- RATING SYSTEM STYLES --- */
+        .rating-container {
+            margin-top: 40px;
+            padding: 20px;
+        }
+        .star-rating {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: center;
+            gap: 10px;
+        }
+        .star-rating input {
+            display: none;
+        }
+        .star-rating label {
+            font-size: 2.5rem;
+            color: #ddd;
+            cursor: pointer;
+            transition: color 0.2s ease-in-out;
+            font-family: Arial, sans-serif;
+        }
+        .star-rating input:checked ~ label,
+        .star-rating label:hover,
+        .star-rating label:hover ~ label {
+            color: #FFD700;
+        }
+
+        /* --- COMMENT SECTION STYLES --- */
+        .comment-section {
+            max-width: 600px;
+            margin: 40px auto;
+            text-align: left;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1); 
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+        
+        .comment-section h3 {
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .comment-section input[type="text"], 
+        .comment-section textarea {
+            width: 100%;
+            border: 2px solid var(--accent);
+            border-radius: 10px;
+            box-sizing: border-box;
+            font-family: inherit;
+            padding: 12px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .comment-section textarea {
+            height: 80px;
+            resize: none;
+        }
+
+        .comment-section button {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* --- COMMENT BUBBLE --- */
+        .comment-bubble {
+            background: white;
+            color: #333;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); 
+            border: 1px solid rgba(0,0,0,0.05);
+            width: 100%;
+            box-sizing: border-box;
+            word-wrap: break-word;
+        }
+
+        .comment-user {
+            display: block;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--accent);
+        }
+
+        .comment-stars {
+            color: #FFD700;
+            font-size: 1rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .comment-text {
+            line-height: 1.5;
+            color: #444;
+        }
+
+        #rating-message {
+            margin-top: 10px;
+            font-style: italic;
+            color: var(--accent);
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="controls">
+            <button id="theme-toggle">Dark Mode</button> 
+            <button id="music-toggle">Play Music</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="goals.html">My Goals</a>
+            <a href="future.html">Future Me</a>
+            <a href="environment.html">My Environment</a>
+            <a href="photography.html">Street Photography</a>
+            <a href="MBML.html">My Brand, My Logo</a>
+            <a href="SocMed.html">Socials</a>
+            <a href="thnx.html">Thank You</a>
+        </nav>
+    </div>
+
+    <main class="content-area">
+        <h1>Thanks for Visiting My Pink World!</h1>
+        <p>I hope you found something here that inspired you or made you smile. Thanks for stopping by!</p>
+        
+        <div class="thnx-gif-container">
+            <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExenJnZ2ZqbXpqYzZ3bHc4dWl1Mzd2ZmNzdmNsZnEzamQweTVhY3Z2OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/p0Zgq6zRrjiak/giphy.gif" alt="Thank You GIF">
+        </div>
+
+        <div class="thnx-text">   
+            <p style="font-size: 1rem; font-weight: normal;">Sulong Edukado! Sulong Edukada! </p>
+        </div>
+
+        <div class="rating-container">
+            <p>Rate your experience:</p>
+            <div class="star-rating">
+                <input type="radio" id="star5" name="rating" value="5"><label for="star5">&#9733;</label>
+                <input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
+                <input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
+                <input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
+                <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
+            </div>
+            <div id="rating-message"></div>
+        </div>
+
+        <div class="comment-section">
+            <h3>Leave a message:</h3>
+            <input type="text" id="username-input" placeholder="Your Name/Username">
+            <textarea id="comment-input" placeholder="Write your thoughts here..."></textarea>
+            <button onclick="addComment()">Post Comment</button>
+            
+            <div id="comments-display"></div>
+        </div>
+    </main>
+
+    <audio id="bg-music" loop><source src="KOLAR_S - Elbi Foodtrip (Official Audio) [dhv4bFCC2fA].mp3"></audio>
+    
+    <script>
+        const stars = document.querySelectorAll('.star-rating input');
+        const message = document.getElementById('rating-message');
+        let selectedRating = 0;
+
+        stars.forEach(star => {
+            star.addEventListener('change', () => {
+                selectedRating = parseInt(star.value);
+                message.textContent = `Thank you for giving me ${selectedRating} stars!`;
+            });
+        });
+
+        const usernameInput = document.getElementById('username-input');
+        const commentInput = document.getElementById('comment-input');
+        const commentsDisplay = document.getElementById('comments-display');
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedComments = JSON.parse(localStorage.getItem('pureJamComments')) || [];
+            savedComments.forEach(c => renderComment(c.user, c.text, c.rating));
+        });
+
+        function addComment() {
+            const user = usernameInput.value.trim() || "Anonymous";
+            const text = commentInput.value.trim();
+            
+            if (text !== "") {
+                renderComment(user, text, selectedRating);
+                saveComment(user, text, selectedRating);
+                
+                commentInput.value = "";
+                selectedRating = 0;
+                stars.forEach(s => s.checked = false);
+                message.textContent = "";
+            }
+        }
+
+        function renderComment(user, text, rating) {
+            const bubble = document.createElement('div');
+            bubble.className = 'comment-bubble';
+            
+            const userSpan = document.createElement('span');
+            userSpan.className = 'comment-user';
+            userSpan.textContent = user;
+            
+            const starSpan = document.createElement('span');
+            starSpan.className = 'comment-stars';
+            // Fix: Use HTML entities for stars to avoid question marks
+            starSpan.innerHTML = rating > 0 ? "&#9733;".repeat(rating) : "";
+            
+            const textDiv = document.createElement('div');
+            textDiv.className = 'comment-text';
+            textDiv.textContent = text;
+            
+            bubble.appendChild(userSpan);
+            bubble.appendChild(starSpan);
+            bubble.appendChild(textDiv);
+            commentsDisplay.prepend(bubble); 
+        }
+
+        function saveComment(user, text, rating) {
+            const savedComments = JSON.parse(localStorage.getItem('pureJamComments')) || [];
+            savedComments.push({ user: user, text: text, rating: rating });
+            localStorage.setItem('pureJamComments', JSON.stringify(savedComments));
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

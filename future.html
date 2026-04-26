@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Future Me | Pure Jam Crochet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Making the image section larger for the Future Me page */
+        .image-container {
+            margin: 30px auto !important;
+            padding: 20px !important;
+            background: white !important;
+            border: 4px solid var(--accent) !important;
+            border-radius: 20px !important;
+            display: inline-block !important;
+            transition: transform 0.3s ease;
+        }
+
+        /* Hover effect: image grows slightly when you look at it */
+        .image-container:hover {
+            transform: scale(1.02);
+        }
+
+        .image-container img {
+            /* Increased from 400px to 550px for a bigger impact */
+            width: 550px !important; 
+            max-width: 100% !important;
+            height: auto !important;
+            display: block !important;
+            border-radius: 10px;
+        }
+
+        /* Styling the paragraph to match the bigger image */
+        .content-area p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 20px auto;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="controls">
+            <button id="theme-toggle">Dark Mode</button>
+            <button id="music-toggle">Play Music</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="goals.html">My Goals</a>
+            <a href="future.html">Future Me</a>
+            <a href="environment.html">My Environment</a>
+            <a href="photography.html">Street Photography</a>
+            <a href="MBML.html">My Brand, My Logo</a>
+            <a href="SocMed.html">Socials</a>
+            <a href="thnx.html">Thank You</a>
+        </nav>
+    </div>
+
+    <main class="content-area">
+        <h1>The Future Jam!</h1>
+        
+        <div class="image-container">
+            <img src="career.jpg" alt="Future Career">
+        </div>
+
+        <p>
+            "Teacher Jam" a version of me that is truly successful and happy. 
+            In this future, I have reached my goal of having my own classroom where I teach children with kindness and simple words. 
+            I am a stable and professional educator who makes a positive impact every day and feels proud of the work I do. 
+            Most importantly, I share this beautiful life with my girlfriend, Aby, who is by my side as we reach our dreams together. 
+            I am able to support my family and build a peaceful home where we are all happy, healthy, and successful.
+        </p>
+    </main>
+
+    <audio id="bg-music" loop><source src="KOLAR_S - Elbi Foodtrip (Official Audio) [dhv4bFCC2fA].mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

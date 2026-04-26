@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>My Brand, My Logo | Pure Jam Crochet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Special styles for the Circular Logo */
+        .logo-circle-container {
+            margin: 30px auto;
+            padding: 10px;
+            background: white;
+            border: 5px solid var(--accent); /* Thicker border for the logo */
+            border-radius: 50%; /* Makes the container a circle */
+            display: inline-block;
+            line-height: 0; /* Removes extra space at the bottom */
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+        }
+
+        .logo-circle-container img {
+            width: 450px !important; /* Made it bigger as requested */
+            height: 450px !important; /* Height must match width for a circle */
+            object-fit: cover; /* Ensures the logo isn't squished */
+            border-radius: 50%; /* Makes the image a circle */
+            display: block;
+        }
+
+        .brand-description {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-wrapper">
+        <div class="controls">
+            <button id="theme-toggle">Dark Mode</button> 
+            <button id="music-toggle">Play Music</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="goals.html">My Goals</a>
+            <a href="future.html">Future Me</a>
+            <a href="environment.html">My Environment</a>
+            <a href="photography.html">Street Photography</a>
+            <a href="MBML.html">My Brand, My Logo</a>
+            <a href="SocMed.html">Socials</a>
+            <a href="thnx.html">Thank You</a>
+        </nav>
+    </div>
+
+    <main class="content-area">
+        <h1>Meet My Brand and My Logo!</h1>
+        
+        <div class="logo-circle-container">
+            <img src="l1.jpg" alt="Pure Jam Crochet Logo">
+        </div>
+
+        <div class="brand-description">
+            <p>Pure Jam Crochet is a small creative brand that turns simple yarn into something magical. We specialize in making high-quality, handmade items that range from cute characters to cozy accessories, all created with a lot of heart and care. Our goal is to share the joy of crochet by providing unique, one-of-a-kind pieces that bring a smile to your face and a bit of color to your day. Whether it is a gift for a loved one or a treat for yourself, every item from Pure Jam is made to feel special and sweet.</p>
+
+            <p>The Pure Jam Crochet logo is a sweet and creative design that perfectly shows off a love for handmade art. At the center is an adorable cat wearing a cozy pink hooded outfit with a tiny star, which gives the brand a very warm and "kawaii" feeling. The cat is hugging a large pink crochet hook that is cleverly shaped like the letter "J" for Jam, making the design feel very personal. With its soft watercolor style and clean circular text, the logo tells everyone that this brand is all about being creative, friendly, and dedicated to the craft of crochet.</p>
+        </div>
+    </main>
+
+    <audio id="bg-music" loop><source src="KOLAR_S - Elbi Foodtrip (Official Audio) [dhv4bFCC2fA].mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
